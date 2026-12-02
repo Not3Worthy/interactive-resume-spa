@@ -22,17 +22,21 @@ export class App {
   facets = signal<Polygon[]>([]);
 
   private readonly basePalette = ['#1e293b', '#334155', '#475569', '#64748b', '#273549'];
-  private readonly hoverPalette = ['#38bdf8', '#0284c7', '#7dd3fc', '#0ea5e9'];
+  private readonly hoverPalette = ['#ffffff', '#7bff00' ];
   
   links = [
           { title: 'Summary', link: '/summary' },
-          { title: 'Technical Skills', link: '/experience' },
-          { title: 'Work Experience', link: '/tech-skills'},
+          { title: 'Technical Skills', link: '/tech-skills' },
+          { title: 'Work Experience', link: '/experience'},
           { title: 'References', link: '/references' },
           { title: 'Contact', link: '/contact' },
         ];
 
   ngOnInit() {
+    this.generateMesh(10, 4);
+  }
+
+  updateMesh(): void {
     this.generateMesh(10, 4);
   }
 

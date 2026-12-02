@@ -35,7 +35,7 @@
   .pill {
     display: flex;
     align-items: center;
-    color: lightblue;
+    color: rgb(102, 107, 109);
     padding-inline: 0.75rem;
     border-radius: 2.75rem;
     transition: background 1s ease;
@@ -64,7 +64,7 @@
 
   .content {
     height: 50vh;
-    border: 1px solid greenyellow;
+    border: 1px solid #7bff00;
   }
 
   .mesh-svg {
@@ -81,5 +81,10 @@
     vector-effect: non-scaling-stroke;
     transition: fill 0.55s cubic-bezier(0.22, 1, 0.36, 1);
     cursor: pointer;
+  }
+
+  .facet:hover {
+    stroke: #7bff00;
+    stroke-width: 1;
   }
 
