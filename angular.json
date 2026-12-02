@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "admin-assistant": {
+    "interactive-resume": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -37,7 +37,7 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "development": {
-              "buildTarget": "admin-assistant:build:development"
+              "buildTarget": "interactive-resume:build:development"
             }
           },
           "defaultConfiguration": "development"
